@@ -137,4 +137,12 @@ $('tmAmb').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;$('tmAm
 function chime(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();[660,880,1320].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t0=ac.currentTime+i*.18;o.frequency.value=f;g.gain.setValueAtTime(.0001,t0);g.gain.exponentialRampToValueAtTime(.2,t0+.02);g.gain.exponentialRampToValueAtTime(.0001,t0+.6);o.connect(g);g.connect(ac.destination);o.start(t0);o.stop(t0+.7)})}catch{}}
 tmPick=(cw().filter(STATS.active).sort((a,b)=>rank(a)-rank(b))[0]||{}).id||'';
 render();tmSet('focus',25);tmStats();
-</script></body></html>
+</script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/coursework/sw.js");
+  });
+}
+</script>
+</body></html>
