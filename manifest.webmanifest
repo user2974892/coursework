@@ -1,0 +1,19 @@
+{
+  "id": "/coursework/",
+  "name": "Coursework Studio",
+  "short_name": "Coursework",
+  "start_url": "/coursework/",
+  "scope": "/coursework/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d13",
+  "theme_color": "#090d13",
+  "icons": [
+    {
+      "src": "/coursework/HB%20logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
